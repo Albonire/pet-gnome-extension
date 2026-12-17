@@ -4,7 +4,7 @@ Bibi es una gata animada para el escritorio GNOME. Descansa en la esquina inferi
 
 ## Demostración
 
-Las vistas muestran los sprites de Bibi y sus acciones. La mirada sigue el cursor durante el uso.
+Bibi Natural v5 incluye 236 fotogramas en 22 secuencias. La primera animación recorre las 16 direcciones de la mirada. En el escritorio, Bibi elige la dirección según la posición del cursor.
 
 ![Bibi mira en distintas direcciones](demo/mirada.gif)
 
@@ -39,7 +39,7 @@ También puedes activarla desde la aplicación Extensiones. Para reemplazar una 
 
 Abre el menú **Bibi** del panel para mostrarla, cambiar su tamaño, seguir el cursor y elegir acciones. Puedes hacer clic sobre ella, arrastrarla, usar el botón central para saltar y el botón derecho para abrir el menú.
 
-Después de dos minutos sin movimiento del cursor puede explorar. Sus paseos automáticos están separados por al menos ocho minutos y vuelve a su esquina. La opción de seguir el cursor mantiene el seguimiento hasta que la desactives.
+Después de dos minutos sin movimiento del cursor puede explorar. En el tamaño predeterminado camina unos 16 píxeles por segundo en ambos sentidos. Vuelve a su esquina después de cada paseo y deja pasar al menos ocho minutos entre salidas automáticas. La opción de seguir el cursor mantiene el seguimiento hasta que la desactives.
 
 ## Desinstalación
 
