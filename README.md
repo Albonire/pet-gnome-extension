@@ -4,7 +4,13 @@ Bibi es una gata animada para el escritorio GNOME. Descansa en la esquina inferi
 
 ## Demostración
 
-Las vistas muestran los sprites de Bibi y sus acciones. La mirada sigue el cursor durante el uso.
+Demostración de Bibi en funcionamiento en GNOME Shell (seguimiento del cursor, salto, menú en el panel, descanso y exploración libre):
+
+![Demostración de Bibi Desktop Pet en GNOME Shell](demo/demo.webp)
+
+También puedes descargar o reproducir la versión completa en 1080p en [demo/demo.mp4](demo/demo.mp4).
+
+Las vistas siguientes muestran los sprites de Bibi y sus acciones:
 
 ![Bibi mira en distintas direcciones](demo/mirada.gif)
 
