@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "sheet": "Bibi-natural-v3.png",
+  "version": 5,
+  "sheet": "Bibi-natural-v5.png",
   "frame_width": 192,
   "frame_height": 208,
   "columns": 12,
@@ -79,7 +79,7 @@
       ],
       "loop": true,
       "mirror": false,
-      "stride_px": 37.1
+      "stride_px": 48.0
     },
     "walk_right": {
       "label": "Camina a la derecha: flanco opuesto",
@@ -115,7 +115,7 @@
       ],
       "loop": true,
       "mirror": false,
-      "stride_px": 30.7
+      "stride_px": 48.0
     },
     "lie_down": {
       "label": "Se acomoda y se acurruca",
@@ -161,16 +161,28 @@
         2,
         3,
         4,
-        5
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
       ],
       "strip": "tiras/sleeping.png",
       "durations_ms": [
-        490,
-        420,
-        460,
-        430,
-        440,
-        480
+        245,
+        245,
+        210,
+        210,
+        230,
+        230,
+        215,
+        215,
+        220,
+        220,
+        240,
+        240
       ],
       "loop": true,
       "mirror": false
@@ -178,18 +190,18 @@
     "wake_up": {
       "label": "Despierta e incorpora el cuerpo",
       "durations_ms": [
-        210,
+        200,
         170,
+        140,
         130,
         125,
-        115,
-        120,
+        135,
         150,
         150,
         160,
-        170,
-        190,
-        210
+        165,
+        180,
+        200
       ],
       "loop": false,
       "mirror": false,
@@ -258,12 +270,12 @@
       ],
       "strip": "tiras/stretch.png",
       "durations_ms": [
-        170,
-        150,
+        155,
+        145,
+        195,
+        520,
         210,
-        540,
-        220,
-        200
+        185
       ],
       "loop": false,
       "mirror": false
@@ -277,16 +289,28 @@
         2,
         3,
         4,
-        5
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
       ],
       "strip": "tiras/yawn.png",
       "durations_ms": [
-        140,
-        140,
-        170,
-        230,
-        140,
-        180
+        85,
+        80,
+        80,
+        85,
+        95,
+        110,
+        210,
+        115,
+        90,
+        85,
+        90,
+        95
       ],
       "loop": false,
       "mirror": false
@@ -375,18 +399,18 @@
     "turn_right": {
       "label": "Gira hacia la derecha sin espejarse",
       "durations_ms": [
-        105,
-        90,
-        88,
-        85,
-        80,
-        100,
-        90,
-        84,
-        85,
-        90,
-        96,
-        105
+        82,
+        76,
+        74,
+        72,
+        72,
+        78,
+        78,
+        72,
+        72,
+        74,
+        76,
+        82
       ],
       "loop": false,
       "mirror": false,
@@ -410,18 +434,18 @@
     "turn_left": {
       "label": "Gira hacia la izquierda sin espejarse",
       "durations_ms": [
-        105,
-        96,
-        90,
-        85,
-        84,
-        90,
-        100,
-        80,
-        85,
-        88,
-        90,
-        105
+        82,
+        76,
+        74,
+        72,
+        72,
+        78,
+        78,
+        72,
+        72,
+        74,
+        76,
+        82
       ],
       "loop": false,
       "mirror": false,
@@ -445,14 +469,18 @@
     "slow_blink": {
       "label": "Parpadea despacio",
       "durations_ms": [
-        105,
-        140,
-        125,
-        145,
-        250,
-        160,
-        105,
-        105
+        80,
+        75,
+        85,
+        90,
+        95,
+        120,
+        210,
+        115,
+        95,
+        85,
+        80,
+        85
       ],
       "loop": false,
       "mirror": false,
@@ -465,21 +493,29 @@
         4,
         5,
         6,
-        7
+        7,
+        8,
+        9,
+        10,
+        11
       ],
       "strip": "tiras/slow_blink.png"
     },
     "ear_twitch": {
       "label": "Mueve una oreja y la punta de la cola",
       "durations_ms": [
+        85,
+        80,
+        85,
+        85,
+        80,
+        85,
         110,
-        125,
-        130,
         105,
-        145,
-        140,
-        125,
-        120
+        110,
+        95,
+        85,
+        85
       ],
       "loop": false,
       "mirror": false,
@@ -492,7 +528,11 @@
         4,
         5,
         6,
-        7
+        7,
+        8,
+        9,
+        10,
+        11
       ],
       "strip": "tiras/ear_twitch.png"
     }
@@ -516,7 +556,7 @@
       "ear_twitch"
     ],
     "click_action": "alert",
-    "walk_velocity_px_s": 46,
+    "walk_velocity_px_s": 47.62,
     "suggested_idle_action_delay_s": [
       12,
       32
@@ -537,11 +577,11 @@
     },
     "turn_motion": "Pause horizontal motion during the turn. Use slower reactions near the edges.",
     "walk_velocity_px_s_by_direction": {
-      "walk_left": 36.81,
-      "walk_right": 30.46
+      "walk_left": 47.62,
+      "walk_right": 47.62
     }
   },
-  "asset_version": "3.0",
+  "asset_version": "5.0",
   "sprite_sequences": {
     "look": {
       "directory": "sprites/look",
@@ -556,45 +596,61 @@
     },
     "waiting": {
       "directory": "sprites/waiting",
-      "frames": 6,
+      "frames": 12,
       "filename_pattern": "%02d.png",
       "loop": true,
-      "fps": 5,
+      "fps": 10,
       "durations_ms": [
-        200,
-        200,
-        200,
-        200,
-        200,
-        200
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
       ]
     },
     "review": {
       "directory": "sprites/review",
-      "frames": 6,
+      "frames": 12,
       "filename_pattern": "%02d.png",
       "loop": true,
-      "fps": 6,
+      "fps": 12,
       "durations_ms": [
-        167,
-        166,
-        167,
-        167,
-        166,
-        167
+        83,
+        84,
+        83,
+        83,
+        84,
+        83,
+        83,
+        84,
+        83,
+        83,
+        84,
+        83
       ]
     },
     "waving": {
       "directory": "sprites/waving",
-      "frames": 4,
+      "frames": 8,
       "filename_pattern": "%02d.png",
       "loop": true,
-      "fps": 7,
+      "fps": 9,
       "durations_ms": [
-        143,
-        143,
-        143,
-        142
+        125,
+        95,
+        110,
+        105,
+        110,
+        105,
+        105,
+        105
       ]
     },
     "failed": {
@@ -604,14 +660,14 @@
       "loop": true,
       "fps": 7,
       "durations_ms": [
-        143,
-        143,
-        143,
-        142,
-        143,
-        143,
-        143,
-        143
+        145,
+        135,
+        145,
+        220,
+        180,
+        140,
+        140,
+        150
       ]
     },
     "running": {
