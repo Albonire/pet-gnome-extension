@@ -1,0 +1,633 @@
+{
+  "version": 3,
+  "sheet": "Bibi-natural-v3.png",
+  "frame_width": 192,
+  "frame_height": 208,
+  "columns": 12,
+  "rows": 16,
+  "origin": "top-left",
+  "floor_y_px": 199,
+  "mirror": false,
+  "note": "Atlas 12 × 16. Individual GNOME sprites specified under sprite_sequences. Walking stride at native scale; use signed stride_px / 1008 ms and multiply by visual scale.",
+  "animations": {
+    "idle": {
+      "label": "En reposo: respiración y parpadeo",
+      "row": 0,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "strip": "tiras/idle.png",
+      "durations_ms": [
+        360,
+        200,
+        160,
+        160,
+        90,
+        190,
+        95,
+        225,
+        230,
+        140,
+        200,
+        300
+      ],
+      "loop": true,
+      "mirror": false
+    },
+    "walk_left": {
+      "label": "Camina a la izquierda: flanco del corazón",
+      "row": 1,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "strip": "tiras/walk_left.png",
+      "durations_ms": [
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84
+      ],
+      "loop": true,
+      "mirror": false,
+      "stride_px": 37.1
+    },
+    "walk_right": {
+      "label": "Camina a la derecha: flanco opuesto",
+      "row": 2,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "strip": "tiras/walk_right.png",
+      "durations_ms": [
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84
+      ],
+      "loop": true,
+      "mirror": false,
+      "stride_px": 30.7
+    },
+    "lie_down": {
+      "label": "Se acomoda y se acurruca",
+      "durations_ms": [
+        160,
+        170,
+        135,
+        125,
+        145,
+        150,
+        155,
+        180,
+        190,
+        215,
+        245,
+        220
+      ],
+      "loop": false,
+      "mirror": false,
+      "row": 3,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "strip": "tiras/lie_down.png"
+    },
+    "sleeping": {
+      "label": "Duerme acurrucada",
+      "row": 4,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "strip": "tiras/sleeping.png",
+      "durations_ms": [
+        490,
+        420,
+        460,
+        430,
+        440,
+        480
+      ],
+      "loop": true,
+      "mirror": false
+    },
+    "wake_up": {
+      "label": "Despierta e incorpora el cuerpo",
+      "durations_ms": [
+        210,
+        170,
+        130,
+        125,
+        115,
+        120,
+        150,
+        150,
+        160,
+        170,
+        190,
+        210
+      ],
+      "loop": false,
+      "mirror": false,
+      "row": 5,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "strip": "tiras/wake_up.png"
+    },
+    "grooming": {
+      "label": "Se lame la pata y se limpia la cara",
+      "row": 6,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "strip": "tiras/grooming.png",
+      "durations_ms": [
+        170,
+        105,
+        105,
+        100,
+        140,
+        115,
+        155,
+        120,
+        220,
+        130,
+        140,
+        180
+      ],
+      "loop": false,
+      "mirror": false
+    },
+    "stretch": {
+      "label": "Se estira",
+      "row": 7,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "strip": "tiras/stretch.png",
+      "durations_ms": [
+        170,
+        150,
+        210,
+        540,
+        220,
+        200
+      ],
+      "loop": false,
+      "mirror": false
+    },
+    "yawn": {
+      "label": "Bosteza",
+      "row": 8,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "strip": "tiras/yawn.png",
+      "durations_ms": [
+        140,
+        140,
+        170,
+        230,
+        140,
+        180
+      ],
+      "loop": false,
+      "mirror": false
+    },
+    "jump": {
+      "label": "Salta y amortigua la caída",
+      "row": 9,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "strip": "tiras/jump.png",
+      "durations_ms": [
+        160,
+        110,
+        92,
+        126,
+        68,
+        72,
+        80,
+        70,
+        68,
+        95,
+        105,
+        150
+      ],
+      "loop": false,
+      "mirror": false
+    },
+    "sniff": {
+      "label": "Olfatea",
+      "row": 10,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "strip": "tiras/sniff.png",
+      "durations_ms": [
+        170,
+        140,
+        170,
+        150,
+        170,
+        180
+      ],
+      "loop": false,
+      "mirror": false
+    },
+    "alert": {
+      "label": "Se pone alerta y gira la cabeza",
+      "row": 11,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "strip": "tiras/alert.png",
+      "durations_ms": [
+        155,
+        155,
+        185,
+        240,
+        210,
+        190
+      ],
+      "loop": false,
+      "mirror": false
+    },
+    "turn_right": {
+      "label": "Gira hacia la derecha sin espejarse",
+      "durations_ms": [
+        105,
+        90,
+        88,
+        85,
+        80,
+        100,
+        90,
+        84,
+        85,
+        90,
+        96,
+        105
+      ],
+      "loop": false,
+      "mirror": false,
+      "row": 12,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "strip": "tiras/turn_right.png"
+    },
+    "turn_left": {
+      "label": "Gira hacia la izquierda sin espejarse",
+      "durations_ms": [
+        105,
+        96,
+        90,
+        85,
+        84,
+        90,
+        100,
+        80,
+        85,
+        88,
+        90,
+        105
+      ],
+      "loop": false,
+      "mirror": false,
+      "row": 13,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "strip": "tiras/turn_left.png"
+    },
+    "slow_blink": {
+      "label": "Parpadea despacio",
+      "durations_ms": [
+        105,
+        140,
+        125,
+        145,
+        250,
+        160,
+        105,
+        105
+      ],
+      "loop": false,
+      "mirror": false,
+      "row": 14,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "strip": "tiras/slow_blink.png"
+    },
+    "ear_twitch": {
+      "label": "Mueve una oreja y la punta de la cola",
+      "durations_ms": [
+        110,
+        125,
+        130,
+        105,
+        145,
+        140,
+        125,
+        120
+      ],
+      "loop": false,
+      "mirror": false,
+      "row": 15,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "strip": "tiras/ear_twitch.png"
+    }
+  },
+  "behavior": {
+    "sleep_route": [
+      "idle",
+      "lie_down",
+      "sleeping",
+      "wake_up",
+      "idle"
+    ],
+    "wake_at_end_of_current_frame": true,
+    "idle_actions": [
+      "grooming",
+      "stretch",
+      "yawn",
+      "sniff",
+      "alert",
+      "slow_blink",
+      "ear_twitch"
+    ],
+    "click_action": "alert",
+    "walk_velocity_px_s": 46,
+    "suggested_idle_action_delay_s": [
+      12,
+      32
+    ],
+    "suggested_sleep_after_inactivity_s": 90,
+    "mobile_or_desktop_system_hooks": "not included; drive from your current app",
+    "turn_routes": {
+      "left_to_right": [
+        "walk_left",
+        "turn_right",
+        "walk_right"
+      ],
+      "right_to_left": [
+        "walk_right",
+        "turn_left",
+        "walk_left"
+      ]
+    },
+    "turn_motion": "Pause horizontal motion during the turn. Use slower reactions near the edges.",
+    "walk_velocity_px_s_by_direction": {
+      "walk_left": 36.81,
+      "walk_right": 30.46
+    }
+  },
+  "asset_version": "3.0",
+  "sprite_sequences": {
+    "look": {
+      "directory": "sprites/look",
+      "frames": 16,
+      "filename_pattern": "%02d.png",
+      "loop": false,
+      "selection": "cursor_direction",
+      "angle_zero": "screen_up",
+      "angle_increment_deg": 22.5,
+      "clockwise": true,
+      "angle_formula": "(degrees(atan2(dx,-dy))+360)%360"
+    },
+    "waiting": {
+      "directory": "sprites/waiting",
+      "frames": 6,
+      "filename_pattern": "%02d.png",
+      "loop": true,
+      "fps": 5,
+      "durations_ms": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "review": {
+      "directory": "sprites/review",
+      "frames": 6,
+      "filename_pattern": "%02d.png",
+      "loop": true,
+      "fps": 6,
+      "durations_ms": [
+        167,
+        166,
+        167,
+        167,
+        166,
+        167
+      ]
+    },
+    "waving": {
+      "directory": "sprites/waving",
+      "frames": 4,
+      "filename_pattern": "%02d.png",
+      "loop": true,
+      "fps": 7,
+      "durations_ms": [
+        143,
+        143,
+        143,
+        142
+      ]
+    },
+    "failed": {
+      "directory": "sprites/failed",
+      "frames": 8,
+      "filename_pattern": "%02d.png",
+      "loop": true,
+      "fps": 7,
+      "durations_ms": [
+        143,
+        143,
+        143,
+        142,
+        143,
+        143,
+        143,
+        143
+      ]
+    },
+    "running": {
+      "directory": "sprites/running",
+      "frames": 6,
+      "filename_pattern": "%02d.png",
+      "loop": true,
+      "fps": 6,
+      "durations_ms": [
+        167,
+        166,
+        167,
+        167,
+        166,
+        167
+      ]
+    }
+  }
+}
