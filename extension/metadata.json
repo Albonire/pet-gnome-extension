@@ -1,0 +1,10 @@
+{
+  "uuid": "bibi-pet@local",
+  "name": "Bibi Desktop Pet",
+  "description": "Interactive desktop pet featuring Bibi with autonomous behavior, cursor tracking, and idle screen exploration.",
+  "shell-version": [
+    "51"
+  ],
+  "version": 3,
+  "url": "https://github.com/Albonire/pet-gnome-extension"
+}
