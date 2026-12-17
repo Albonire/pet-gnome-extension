@@ -10,6 +10,14 @@ Bibi Natural v5 incluye 236 fotogramas en 22 secuencias. La primera animación r
 
 ![Bibi realiza varias acciones](demo/acciones.gif)
 
+### Vídeo de la versión anterior
+
+Esta grabación muestra cómo interactuar con Bibi en GNOME Shell, abrir el menú del panel y activar la exploración.
+
+![Demostración de Bibi Desktop Pet en GNOME Shell](demo/demo.webp)
+
+[Ver el vídeo completo en 1080p](demo/demo.mp4)
+
 ## Requisitos
 
 - GNOME Shell 51, probado en la versión 51.2.
