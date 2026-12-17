@@ -16,7 +16,8 @@ const HOME_MARGIN_X = 24;
 const FLOOR_MARGIN_Y = 8;
 const TICK_MS = 33;
 const CURSOR_IDLE_ROAM_MS = 120000;
-const walk_rate = 0.55;
+const motion_scale = 1.15;
+const walk_speed = 26.19;
 const walk_cooldown_ms = 8 * 60 * 1000;
 const GRAVITY = 1450;
 const SPRITE_LOAD_BATCH_SIZE = 3;
@@ -32,6 +33,8 @@ function load_animations(path) {
     for (const def of Object.values(animations)) {
         def.count = def.columns.length;
         def.duration = def.durations_ms.reduce((total, ms) => total + ms, 0);
+        if (def.stride_px)
+            def.walk_rate = walk_speed * def.duration / (1000 * def.stride_px * motion_scale);
     }
     for (const [name, sequence] of Object.entries(sprite_sequences)) {
         animations[name] = {
@@ -496,6 +499,7 @@ class BibiPetController {
             reactive: true,
             clip_to_allocation: true,
         });
+        this._actor.set_pivot_point(0.5, 199 / BASE_HEIGHT);
         this._actor.connect('destroy', () => {
             this._actor = null;
             this._sprite = null;
@@ -550,7 +554,10 @@ class BibiPetController {
             return;
 
         if (restart || this._animState !== stateName) {
-            if (!stateName.startsWith('walk_') && !stateName.startsWith('turn_'))
+            const moving = stateName.startsWith('walk_') || stateName.startsWith('turn_');
+            const scale = moving ? motion_scale : 1;
+            this._actor.set_scale(scale, scale);
+            if (!moving)
                 this._direction = 0;
             this._animState = stateName;
             this._frameIndex = 0;
@@ -829,7 +836,7 @@ class BibiPetController {
         const def = this._animations[this._animState];
         if (def.manual)
             return;
-        this._frameElapsedMs += def.stride_px ? dtMs * walk_rate : dtMs;
+        this._frameElapsedMs += dtMs * (def.walk_rate ?? 1);
         while (true) {
             const duration = def.durations_ms?.[this._frameIndex] ?? 1000 / def.fps;
             if (this._frameElapsedMs < duration)
@@ -989,6 +996,9 @@ class BibiPetController {
     }
 
     _moveToward(targetX, targetY, dtSec) {
+        const area = this._getWorkArea();
+        const margin = Math.ceil(this._width * (motion_scale - 1) / 2);
+        targetX = Math.max(area.x + margin, Math.min(targetX, area.x + area.width - this._width - margin));
         const dx = targetX - this._x;
         const dy = targetY - this._y;
         const dist = Math.hypot(dx, dy);
@@ -1016,8 +1026,7 @@ class BibiPetController {
         }
         this._direction = direction;
         this._setAnim(direction > 0 ? 'walk_right' : 'walk_left');
-        const gait = this._animations[this._animState];
-        const speed = gait.stride_px * this._scale * walk_rate * 1000 / gait.duration;
+        const speed = walk_speed * this._scale;
         const step = Math.min(dist, speed * dtSec);
         this._x += (dx / dist) * step;
         this._y += (dy / dist) * step;

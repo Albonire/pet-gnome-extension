@@ -79,7 +79,7 @@
       ],
       "loop": true,
       "mirror": false,
-      "stride_px": 48.0
+      "stride_px": 54.0
     },
     "walk_right": {
       "label": "Camina a la derecha: flanco opuesto",
@@ -115,7 +115,7 @@
       ],
       "loop": true,
       "mirror": false,
-      "stride_px": 48.0
+      "stride_px": 54.0
     },
     "lie_down": {
       "label": "Se acomoda y se acurruca",
@@ -556,7 +556,7 @@
       "ear_twitch"
     ],
     "click_action": "alert",
-    "walk_velocity_px_s": 47.62,
+    "walk_velocity_px_s": 53.57,
     "suggested_idle_action_delay_s": [
       12,
       32
@@ -577,8 +577,8 @@
     },
     "turn_motion": "Pause horizontal motion during the turn. Use slower reactions near the edges.",
     "walk_velocity_px_s_by_direction": {
-      "walk_left": 47.62,
-      "walk_right": 47.62
+      "walk_left": 53.57,
+      "walk_right": 53.57
     }
   },
   "asset_version": "5.0",
